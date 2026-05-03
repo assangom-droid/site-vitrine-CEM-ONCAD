@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Vie scolaire au CEM ONCAD - Clubs, activités parascolaires et règlement intérieur.">
+    <title>Vie Scolaire - CEM ONCAD</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="header" id="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <div class="logo-icon"><i class="fas fa-graduation-cap"></i></div>
+                    <div class="logo-text"><h1>CEM ONCAD</h1><p>Collège d'Enseignement Moyen</p></div>
+                </div>
+                <nav class="navbar" id="navbar">
+                    <ul class="nav-links">
+                        <li><a href="index.html"><i class="fas fa-home"></i> Accueil</a></li>
+                        <li><a href="about.html"><i class="fas fa-info-circle"></i> À propos</a></li>
+                        <li><a href="scolarite.html"><i class="fas fa-book"></i> Scolarité</a></li>
+                        <li><a href="equipe.html"><i class="fas fa-users"></i> Équipe</a></li>
+                        <li><a href="actualites.html"><i class="fas fa-newspaper"></i> Actualités</a></li>
+                        <li><a href="vie-scolaire.html" class="active"><i class="fas fa-trophy"></i> Vie Scolaire</a></li>
+                        <li><a href="contact.html"><i class="fas fa-envelope"></i> Contact</a></li>
+                    </ul>
+                </nav>
+                <div class="header-actions">
+                    <a href="contact.html#inscription" class="btn btn-primary btn-sm"><i class="fas fa-user-plus"></i> Inscription</a>
+                    <button class="menu-toggle" id="menuToggle" aria-label="Menu"><span></span><span></span><span></span></button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="page-hero">
+        <div class="page-hero-overlay"></div>
+        <div class="container">
+            <div class="page-hero-content">
+                <h2>Vie Scolaire</h2>
+                <p>Clubs, activités parascolaires et règlement intérieur</p>
+                <div class="breadcrumb">
+                    <a href="index.html">Accueil</a>
+                    <i class="fas fa-chevron-right"></i>
+                    <span>Vie Scolaire</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CLUBS ET ACTIVITÉS -->
+    <section class="section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge"><i class="fas fa-star"></i> Clubs</span>
+                <h2 class="section-title">Clubs &amp; Activités Parascolaires</h2>
+                <div class="section-divider"></div>
+            </div>
+            <div class="clubs-grid">
+                <div class="club-card">
+                    <div class="club-icon"><i class="fas fa-flask"></i></div>
+                    <h3>Club des Sciences</h3>
+                    <p>Expériences pratiques, ateliers scientifiques et découverte des phénomènes naturels. Les élèves réalisent des projets expérimentaux encadrés par les professeurs.</p>
+                    <div class="club-info">
+                        <span><i class="fas fa-calendar"></i> Mercredi après-midi</span>
+                        <span><i class="fas fa-users"></i> 25 membres</span>
+                    </div>
+                </div>
+                <div class="club-card">
+                    <div class="club-icon"><i class="fas fa-book-open"></i></div>
+                    <h3>Club de Lecture</h3>
+                    <p>Promotion de la lecture et de la littérature en arabe et en français. Les élèves partagent leurs lectures, organisent des débats et participent à des concours de lecture.</p>
+                    <div class="club-info">
+                        <span><i class="fas fa-calendar"></i> Lundi après-midi</span>
+                        <span><i class="fas fa-users"></i> 30 membres</span>
+                    </div>
+                </div>
+                <div class="club-card">
+                    <div class="club-icon"><i class="fas fa-futbol"></i></div>
+                    <h3>Club Football</h3>
+                    <p>Entraînements réguliers et participation aux tournois inter-établissements. Le club développe l'esprit d'équipe, la discipline et les valeurs sportives.</p>
+                    <div class="club-info">
+                        <span><i class="fas fa-calendar"></i> Mardi &amp; Jeudi</span>
+                        <span><i class="fas fa-users"></i> 30 joueurs</span>
+                    </div>
+                </div>
+                <div class="club-card">
+                    <div class="club-icon"><i class="fas fa-running"></i></div>
+                    <h3>Athlétisme</h3>
+                    <p>Course, saut en longueur, lancer du poids. Préparation aux jeux scolaires de wilaya avec un programme d'entraînement structuré.</p>
+                    <div class="club-info">
+                        <span><i class="fas fa-calendar"></i> Dimanche &amp; Mercredi</span>
+                        <span><i class="fas fa-users"></i> 20 athlètes</span>
+                    </div>
+                </div>
+                <div class="club-card">
+                    <div class="club-icon"><i class="fas fa-palette"></i></div>
+                    <h3>Club d'Art &amp; Dessin</h3>
+                    <p>Dessin, peinture, calligraphie arabe et arts plastiques. Les créations des élèves sont exposées lors des événements scolaires et culturels.</p>
+                    <div class="club-info">
+                        <span><i class="fas fa-calendar"></i> Jeudi après-midi</span>
+                        <span><i class="fas fa-users"></i> 22 membres</span>
+                    </div>
+                </div>
+                <div class="club-card">
+                    <div class="club-icon"><i class="fas fa-bus"></i></div>
+                    <h3>Sorties Pédagogiques</h3>
+                    <p>Visites de musées, sites historiques, entreprises et institutions. Des sorties enrichissantes qui complètent l'enseignement en classe et ouvrent les horizons des élèves.</p>
+                    <div class="club-info">
+                        <span><i class="fas fa-calendar"></i> Mensuellement</span>
+                        <span><i class="fas fa-users"></i> Tous les élèves</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- GALERIE -->
+    <section class="section section-alt">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge"><i class="fas fa-images"></i> Galerie</span>
+                <h2 class="section-title">Galerie Photos</h2>
+                <div class="section-divider"></div>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <div class="gallery-placeholder"><i class="fas fa-flask"></i><span>Journée des Sciences</span></div>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-placeholder"><i class="fas fa-futbol"></i><span>Tournoi de Football</span></div>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-placeholder"><i class="fas fa-palette"></i><span>Exposition Artistique</span></div>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-placeholder"><i class="fas fa-flag"></i><span>Fête Nationale</span></div>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-placeholder"><i class="fas fa-award"></i><span>Cérémonie de Remise de Prix</span></div>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-placeholder"><i class="fas fa-bus"></i><span>Sortie Pédagogique</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- RÈGLEMENT INTÉRIEUR -->
+    <section class="section" id="reglement">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge"><i class="fas fa-gavel"></i> Règles</span>
+                <h2 class="section-title">Règlement Intérieur</h2>
+                <div class="section-divider"></div>
+            </div>
+            <div class="reglement-content">
+                <div class="reglement-card">
+                    <div class="reglement-icon"><i class="fas fa-check-circle" style="color:var(--secondary)"></i></div>
+                    <h3>Droits des Élèves</h3>
+                    <ul>
+                        <li>Droit à un enseignement de qualité dans toutes les matières</li>
+                        <li>Droit à l'expression et à la participation dans la vie scolaire</li>
+                        <li>Droit à un environnement sécurisé et bienveillant</li>
+                        <li>Droit à un suivi personnalisé par les enseignants</li>
+                        <li>Droit à participer aux activités parascolaires</li>
+                        <li>Droit à l'information et à l'orientation scolaire</li>
+                    </ul>
+                </div>
+                <div class="reglement-card">
+                    <div class="reglement-icon"><i class="fas fa-exclamation-triangle" style="color:var(--accent)"></i></div>
+                    <h3>Obligations des Élèves</h3>
+                    <ul>
+                        <li>Respect de l'heure d'arrivée (8h00 au plus tard)</li>
+                        <li>Port d'une tenue correcte et décente</li>
+                        <li>Respect des enseignants, du personnel et des camarades</li>
+                        <li>Entretenir et respecter les équipements de l'établissement</li>
+                        <li>Interdiction des téléphones portables en classe</li>
+                        <li>Justification de toute absence par les parents</li>
+                    </ul>
+                </div>
+                <div class="reglement-card">
+                    <div class="reglement-icon"><i class="fas fa-users" style="color:var(--primary)"></i></div>
+                    <h3>Rôle des Parents</h3>
+                    <ul>
+                        <li>S'assurer de la ponctualité et de l'assiduité de leurs enfants</li>
+                        <li>Vérifier et signer régulièrement le carnet de correspondance</li>
+                        <li>Participer aux réunions parents-professeurs</li>
+                        <li>Justifier toute absence dans les 48 heures</li>
+                        <li>Collaborer avec l'équipe éducative</li>
+                        <li>Veiller au respect des règles de l'établissement</li>
+                    </ul>
+                </div>
+                <div class="reglement-card">
+                    <div class="reglement-icon"><i class="fas fa-ban" style="color:var(--accent)"></i></div>
+                    <h3>Comportements Interdits</h3>
+                    <ul>
+                        <li>Tout acte de violence physique ou verbale</li>
+                        <li>Le harcèlement et l'intimidation</li>
+                        <li>La consommation de tabac ou de toute substance</li>
+                        <li>La dégradation du matériel scolaire</li>
+                        <li>La triche lors des évaluations</li>
+                        <li>Quitter l'établissement sans autorisation</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-top">
+            <div class="container">
+                <div class="footer-grid">
+                    <div class="footer-col footer-about">
+                        <div class="footer-logo">
+                            <div class="logo-icon"><i class="fas fa-graduation-cap"></i></div>
+                            <div class="logo-text"><h3>CEM ONCAD</h3><p>Collège d'Enseignement Moyen</p></div>
+                        </div>
+                        <p class="footer-description">Le CEM ONCAD est un établissement dédié à l'excellence éducative.</p>
+                    </div>
+                    <div class="footer-col">
+                        <h3>Liens Rapides</h3>
+                        <ul>
+                            <li><a href="index.html"><i class="fas fa-chevron-right"></i> Accueil</a></li>
+                            <li><a href="vie-scolaire.html"><i class="fas fa-chevron-right"></i> Vie Scolaire</a></li>
+                            <li><a href="scolarite.html"><i class="fas fa-chevron-right"></i> Scolarité</a></li>
+                            <li><a href="contact.html"><i class="fas fa-chevron-right"></i> Contact</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h3>Contact</h3>
+                        <div class="footer-contact">
+                            <div class="contact-item"><i class="fas fa-map-marker-alt"></i><span>CEM ONCAD, Algérie</span></div>
+                            <div class="contact-item"><i class="fas fa-phone"></i><span>+213 XX XX XX XX</span></div>
+                            <div class="contact-item"><i class="fas fa-envelope"></i><span>contact@cemoncad.dz</span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <div class="footer-bottom-content"><p>&copy; 2024 CEM ONCAD - Tous droits réservés</p></div>
+            </div>
+        </div>
+    </footer>
+
+    <button class="back-to-top" id="backToTop" aria-label="Retour en haut"><i class="fas fa-arrow-up"></i></button>
+
+    <div class="ai-chat-widget">
+        <button class="ai-chat-toggle" id="chatToggle" aria-label="Assistant IA CEM ONCAD">
+            <i class="fas fa-robot"></i><span class="chat-badge">AI</span>
+        </button>
+        <div class="ai-chat-panel" id="chatPanel">
+            <div class="chat-header">
+                <div class="chat-header-info">
+                    <div class="chat-avatar"><i class="fas fa-graduation-cap"></i></div>
+                    <div><h4>Assistant CEM ONCAD</h4><span class="chat-status">Claude Sonnet 4 · En ligne</span></div>
+                </div>
+                <button class="chat-close" id="chatClose" aria-label="Fermer"><i class="fas fa-times"></i></button>
+            </div>
+            <div class="chat-messages" id="chatMessages">
+                <div class="chat-message assistant">
+                    <div class="message-avatar"><i class="fas fa-graduation-cap"></i></div>
+                    <div class="message-content">Bonjour ! Je peux vous informer sur nos clubs, activités et le règlement intérieur. Comment puis-je vous aider ?</div>
+                </div>
+            </div>
+            <div class="chat-powered-by"><i class="fas fa-robot"></i> Propulsé par <strong>Claude Sonnet 4</strong> · Anthropic</div>
+            <div class="chat-input-area">
+                <input type="text" id="chatInput" placeholder="Votre question..." autocomplete="off" />
+                <button id="chatSend" title="Envoyer"><i class="fas fa-paper-plane"></i></button>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+    <script src="js/chatbot.js"></script>
+</body>
+</html>
